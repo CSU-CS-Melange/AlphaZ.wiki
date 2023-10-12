@@ -35,6 +35,16 @@ Launch Eclipse and do the following:
 
 There are many other bundles in the AlphaZ source tree, but these are the most important ones and contain the majority of the execution path used in code generation.
 
+### Confirm that there are no compilation errors
+
+You may see errors on Tom files (files ending with `.t`).
+This is likely because Eclipse has not yet been able to index them.
+You may need to do the following:
+1. Navigate to Eclipse Preferences > Tom
+1. Click the "Find all .tom files in current workspace” button to populate the display window
+1. Apply and Close
+1. Project > Clean to do a full rebuild
+
 ## Create simple alphabets program
 
 In Eclipse, make a new blank project in your workspace.
