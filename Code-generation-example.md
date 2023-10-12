@@ -53,6 +53,7 @@ let
 ```
 And create a compiler script (`.cs`) file, we’ll call it `main.cs` here with the following:
 ```
+# main.cs
 prog = ReadAlphabets("main.ab");
 system = "main";
 outDir = "out";
