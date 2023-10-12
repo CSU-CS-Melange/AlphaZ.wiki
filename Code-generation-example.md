@@ -33,6 +33,8 @@ Launch Eclipse and do the following:
 * `org.polymodel.polyhedralIR`
 * `org.polymodel.polyhedralIR.codegen`
 
+There are many other bundles in the AlphaZ source tree, but these are the most important ones and contain the majority of the execution path used in code generation.
+
 ## Create simple alphabets program
 
 In Eclipse, make a new blank project in your workspace.
