@@ -1,0 +1,34 @@
+# Code generation
+
+This page illustrates the main execution path in the AlphaZ source code during code generation.
+We use the simplest vanilla matrix multiplication program as the working example.
+
+# Prereqs
+
+This assumes you have a working instance of Eclipse up and running and the AlphaZ plugin installed and the AlphaZ source imported.
+
+## Set up an Eclipse instance
+
+You can do this by cloning the repo and running the [`make-bundle.sh`](https://github.com/CSU-CS-Melange/AlphaZ/blob/main/scripts/make-bundle.sh) script as follows:
+```
+$ ./scripts/make-bundle.sh linux-x86
+```
+This will create an Eclipse instance in a new subdirectory called `eclipse` with all of the necessary dependencies installed.
+(Note you can make a bundle for Mac by passing `mac-x86` or `mac-aarch64` to the script instead and it will create an Eclipse.app instance under a new subdirectory called `alphaz-bundle`)
+
+## Import the relevant AlphaZ source
+
+Launch Eclipse and do the following:
+
+1. File > Import… > General > Existing Projects into Workspace > click Next
+1. Select root directory > Browse to the repo root directory > browse to the `bundles` subdirectory
+1. In the list of projects now populated in the window > Deselect All
+1. Select the following 4 projects
+* `edu.csu.melange.alphaz.commands.scripts.mde`
+* `edu.csu.melange.alphaz.mde`
+* `org.polymodel.polyhedralIR`
+* `org.polymodel.polyhedralIR.codegen`
+
+
+
+
