@@ -1,5 +1,3 @@
-# Code generation
-
 This page illustrates the main execution path in the AlphaZ source code during code generation.
 We use the simplest vanilla matrix multiplication program as the working example.
 
@@ -35,6 +33,29 @@ Launch Eclipse and do the following:
 * `org.polymodel.polyhedralIR`
 * `org.polymodel.polyhedralIR.codegen`
 
+## Create simple matmult alphabets program
 
+In Eclipse, make a new blank project in your workspace.
+Then create an alphabets (`.ab`) file, we’ll call it `main.ab` here with the following:
+```
+// main.ab
+affine main {N | N>5}
+input
+	float A {i,j | 0<=i,j<N};
+	float B {i,j | 0<=i,j<N};
 
+output
+	float C {i,j | 0<=i,j<N};
+	
+let
+	C[i,j] = reduce(+, (i,j,k->i,j), A[i,k] * B[k,j]);
+.
+```
+And create a compiler script (`.cs`) file, we’ll call it `main.cs` here with the following:
+```
+prog = ReadAlphabets("main.ab");
+system = "main";
+outDir = "out";
 
+generateScheduledCode(prog, system, outDir);
+```
