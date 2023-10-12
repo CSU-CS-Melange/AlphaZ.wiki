@@ -9,8 +9,14 @@ This assumes you have a working instance of Eclipse up and running and the Alpha
 
 ## Set up an Eclipse instance
 
-You can do this by cloning the repo and running the [`make-bundle.sh`](https://github.com/CSU-CS-Melange/AlphaZ/blob/main/scripts/make-bundle.sh) script as follows:
+You can do this with the following.
+Clone the repo with:
 ```
+$ git clone git@github.com:CSU-CS-Melange/AlphaZ.git
+```
+Run the [`make-bundle.sh`](https://github.com/CSU-CS-Melange/AlphaZ/blob/main/scripts/make-bundle.sh) to build an Eclipse instance for your particular target platform with:
+```
+$ cd AlphaZ
 $ ./scripts/make-bundle.sh linux-x86
 ```
 This will create an Eclipse instance in a new subdirectory called `eclipse` with all of the necessary dependencies installed.
@@ -21,7 +27,7 @@ This will create an Eclipse instance in a new subdirectory called `eclipse` with
 Launch Eclipse and do the following:
 
 1. File > Import… > General > Existing Projects into Workspace > click Next
-1. Select root directory > Browse to the repo root directory > browse to the `bundles` subdirectory
+1. Select root directory > Browse to the repo root directory > browse to the [`bundles`](https://github.com/CSU-CS-Melange/AlphaZ/tree/main/bundles) subdirectory
 1. In the list of projects now populated in the window > Deselect All
 1. Select the following 4 projects
 * `edu.csu.melange.alphaz.commands.scripts.mde`
