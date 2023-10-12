@@ -5,7 +5,7 @@ We use the simplest vanilla matrix multiplication program as the working example
 
 This assumes you have a working instance of Eclipse up and running and the AlphaZ plugin installed and the AlphaZ source imported.
 
-## Set up an Eclipse instance
+## Set up Eclipse
 
 You can do this with the following.
 Clone the repo with:
@@ -20,7 +20,7 @@ $ ./scripts/make-bundle.sh linux-x86
 This will create an Eclipse instance in a new subdirectory called `eclipse` with all of the necessary dependencies installed.
 (Note you can make a bundle for Mac by passing `mac-x86` or `mac-aarch64` to the script instead and it will create an Eclipse.app instance under a new subdirectory called `alphaz-bundle`)
 
-## Import the relevant AlphaZ source
+## Import AlphaZ source
 
 Launch Eclipse and do the following:
 
@@ -33,7 +33,7 @@ Launch Eclipse and do the following:
 * `org.polymodel.polyhedralIR`
 * `org.polymodel.polyhedralIR.codegen`
 
-## Create simple matmult alphabets program
+## Create simple alphabets program
 
 In Eclipse, make a new blank project in your workspace.
 Then create an alphabets (`.ab`) file, we’ll call it `main.ab` here with the following:
