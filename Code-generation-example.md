@@ -87,7 +87,9 @@ You can't set break points in the compiler scripts themselves, only on the java 
 The high level flow is like this:  
 `edu.csu.melange.alphaz.commands.scripts.mde` -> `edu.csu.melange.alphaz.mde` -> `org.polymodel.polyhedralIR` -> `org.polymodel.polyhedralIR.codegen`
 
-## Set first breakpoint
+## High-level execution path
+
+This section highlights the main pieces that get called during code generation.
 
 Set a break point in [`alphaz.mde.CodeGen:generateScheduledCode#L54`](https://github.com/CSU-CS-Melange/AlphaZ/blob/aefe8dcd18822c38591abb4ee301cb33f8fce806/bundles/edu.csu.melange.alphaz.mde/src-gen/alphaz/mde/CodeGen.java#L54).
 Right click the compiler script file and select “Debug As > Compiler Script”.
