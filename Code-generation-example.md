@@ -48,10 +48,10 @@ You may need to do the following:
 ## Create simple alphabets program
 
 In Eclipse, make a new blank project in your workspace.
-Then create an alphabets (`.ab`) file, we’ll call it `main.ab` here with the following:
+Then create an alphabets (`.ab`) file, we’ll call it `matmult.ab` here with the following:
 ```
-// main.ab
-affine main {N | N>5}
+// matmult.ab
+affine matmult {N | N>5}
 input
 	float A {i,j | 0<=i,j<N};
 	float B {i,j | 0<=i,j<N};
@@ -63,11 +63,11 @@ let
 	C[i,j] = reduce(+, (i,j,k->i,j), A[i,k] * B[k,j]);
 .
 ```
-And create a compiler script (`.cs`) file, we’ll call it `main.cs` here with the following:
+And create a compiler script (`.cs`) file, we’ll call it `matmult.cs` here with the following:
 ```
-# main.cs
-prog = ReadAlphabets("main.ab");
-system = "main";
+# matmult.cs
+prog = ReadAlphabets("matmult.ab");
+system = "matmult";
 outDir = "out";
 
 generateScheduledCode(prog, system, outDir);
@@ -86,3 +86,10 @@ You can't set break points in the compiler scripts themselves, only on the java 
 
 The high level flow is like this:  
 `edu.csu.melange.alphaz.commands.scripts.mde` -> `edu.csu.melange.alphaz.mde` -> `org.polymodel.polyhedralIR` -> `org.polymodel.polyhedralIR.codegen`
+
+## Set first breakpoint
+
+Set a break point in [`alphaz.mde.CodeGen:generateScheduledCode#L47`](https://github.com/CSU-CS-Melange/AlphaZ/blob/aefe8dcd18822c38591abb4ee301cb33f8fce806/bundles/edu.csu.melange.alphaz.mde/src-gen/alphaz/mde/CodeGen.java#L54).
+Right click the compiler script file and select “Debug As > Compiler Script”.
+Execution will be caught on this breakpoint.
+
