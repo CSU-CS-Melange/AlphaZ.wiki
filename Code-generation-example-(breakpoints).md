@@ -2,7 +2,7 @@ This file contains the primary breakpoints that complement the code [Code genera
 These are the primary points of interest with respect to how code generation works.
 
 These breakpoints correspond to the state of the repository at commit `aefe8dcd18822c38591abb4ee301cb33f8fce806`.
-You may need to checkout this particular commit before importing:
+You may need to checkout this particular commit before importing if things have diverged significantly:
 ```
 $ git checkout 0ccfc67c61bde13dfc9b31cfe43366ce3a321108
 ```
