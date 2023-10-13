@@ -96,7 +96,7 @@ Right click the compiler script file and select “Debug As > Compiler Script”
 Execution will be caught on this breakpoint.
 
 The primary points of interest are listed below.
-You can optionally [import the breakpoints file](https://github.com/CSU-CS-Melange/AlphaZ/wiki/Code-generation-example-(breakpoints)) to automatically set everything.
+You can optionally [import breakpoints](https://github.com/CSU-CS-Melange/AlphaZ/wiki/Code-generation-example-(breakpoints)) to automatically set everything.
 
 * [`alphaz.mde.CodeGen:generateScheduledCode#L54`](https://github.com/CSU-CS-Melange/AlphaZ/blob/aefe8dcd18822c38591abb4ee301cb33f8fce806/bundles/edu.csu.melange.alphaz.mde/src-gen/alphaz/mde/CodeGen.java#L54)
 * [`org.polymodel.polyhedralIR.polyIRCG.generator.C:systemCodeGenenration#L119`](https://github.com/CSU-CS-Melange/AlphaZ/blob/aefe8dcd18822c38591abb4ee301cb33f8fce806/bundles/org.polymodel.polyhedralIR.codegen/src/org/polymodel/polyhedralIR/polyIRCG/generator/C/ScheduledC.java#L119)
