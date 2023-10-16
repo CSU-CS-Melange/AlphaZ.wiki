@@ -85,7 +85,7 @@ If you want to debug the ReadAlphabets script command for example, then you woul
 You can't set break points in the compiler scripts themselves, only on the java (or xtend) code into which they call.
 
 The mapping between a compiler script command and its corresponding script class is defined in the [`edu.csu.melange.alphaz.commands.scripts.mde/plugin.xml` file](https://github.com/CSU-CS-Melange/AlphaZ/blob/main/bundles/edu.csu.melange.alphaz.commands.scripts.mde/plugin.xml).
-For example, the name `generateScheduledCode` starting with a lower-case “g” as used in the compiler script above is linked to the `edu.csu.melange.alphaz.commands.scripts.GenerateScheduledCode` class.
+For example, the name `generateScheduledCode` starting with a lower-case “g” as used in the compiler script above is linked to the [`edu.csu.melange.alphaz.commands.scripts.GenerateScheduledCode`](https://github.com/CSU-CS-Melange/AlphaZ/blob/aefe8dcd18822c38591abb4ee301cb33f8fce806/bundles/edu.csu.melange.alphaz.commands.scripts.mde/src-gen/edu/csu/melange/alphaz/commands/scripts/GenerateScheduledCode.java) class.
 
 The high level flow is like this:  
 `edu.csu.melange.alphaz.commands.scripts.mde` -> `edu.csu.melange.alphaz.mde` -> `org.polymodel.polyhedralIR` -> `org.polymodel.polyhedralIR.codegen`
