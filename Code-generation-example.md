@@ -80,12 +80,12 @@ Recall that the way to invoke AlphaZ is via compiler scripts.
 Any command that you can write inside a compiler script (e.g., ReadAlphabets, generateScheduledCode, etc) has a corresponding class in [`edu.csu.melange.alphaz.commands.scripts.mde`](https://github.com/CSU-CS-Melange/AlphaZ/tree/main/bundles/edu.csu.melange.alphaz.commands.scripts.mde/src-gen/edu/csu/melange/alphaz/commands/scripts).
 Each of these (script) classes call into one of the handful of main entry point classes in [`edu.csu.melange.alphaz.mde`](https://github.com/CSU-CS-Melange/AlphaZ/tree/main/bundles/edu.csu.melange.alphaz.mde/src-gen/alphaz/mde).
 
-The mapping between the compiler script command and its corresponding script class is defined in the [`edu.csu.melange.alphaz.commands.scripts.mde/plugin.xml` file](https://github.com/CSU-CS-Melange/AlphaZ/blob/main/bundles/edu.csu.melange.alphaz.commands.scripts.mde/plugin.xml).
-For example, the name “generateScheduledCode” starting with a lower-case “g” as used in the compiler script above is linked to the `edu.csu.melange.alphaz.commands.scripts.GenerateScheduledCode` class.
-
 For example, when you run a compiler script that contains the `ReadAlphabets` command, Eclipse calls into [`edu.csu.melange.alphaz.commands.scripts.ReadAlphabets`](https://github.com/CSU-CS-Melange/AlphaZ/blob/main/bundles/edu.csu.melange.alphaz.commands.scripts.mde/src-gen/edu/csu/melange/alphaz/commands/scripts/ReadAlphabets.java#L13) which in turn calls into the [`alphaz.mde.Basic:ReadAlphabets` function](https://github.com/CSU-CS-Melange/AlphaZ/blob/main/bundles/edu.csu.melange.alphaz.mde/src-gen/alphaz/mde/Basic.java#L212).
 If you want to debug the ReadAlphabets script command for example, then you would want to set a break point in one of these java files.
 You can't set break points in the compiler scripts themselves, only on the java (or xtend) code into which they call.
+
+The mapping between a compiler script command and its corresponding script class is defined in the [`edu.csu.melange.alphaz.commands.scripts.mde/plugin.xml` file](https://github.com/CSU-CS-Melange/AlphaZ/blob/main/bundles/edu.csu.melange.alphaz.commands.scripts.mde/plugin.xml).
+For example, the name `generateScheduledCode` starting with a lower-case “g” as used in the compiler script above is linked to the `edu.csu.melange.alphaz.commands.scripts.GenerateScheduledCode` class.
 
 The high level flow is like this:  
 `edu.csu.melange.alphaz.commands.scripts.mde` -> `edu.csu.melange.alphaz.mde` -> `org.polymodel.polyhedralIR` -> `org.polymodel.polyhedralIR.codegen`
